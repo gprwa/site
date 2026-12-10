@@ -378,75 +378,69 @@ function Committee() {
 
                 <div class="member-card">
                     <div class="member-avatar">P</div>
-                    <h4>Sh. Pankaj Gupta</h4>
+                    <h4>Sh. Nitin Aggarwal</h4>
                     <p>President</p>
                 </div>
 
                 <div class="member-card">
                     <div class="member-avatar">VP</div>
-                    <h4>Sh. Nitin Aggarwal</h4>
+                    <h4>Sh. Amitabh Singh</h4>
                     <p>Vice President</p>
                     
                 </div>
 
                 <div class="member-card">
                     <div class="member-avatar">GS</div>
-                    <h4>Sh. Amitabh Singh</h4>
+                    <h4>Sh. Purushottam Chaudhary</h4>
                     <p>General Secretary</p>
                     
                 </div>
 
                 <div class="member-card">
                     <div class="member-avatar">JS</div>
-                    <h4>Sh. Navneet Bathri</h4>
+                    <h4>Sh. Vijjwal Kaushik</h4>
                     <p>Joint Secretary</p>
                 </div>
 
                 <div class="member-card">
                     <div class="member-avatar">T</div>
-                    <h4>Sh. Kuldeep Shukla</h4>
+                    <h4>Sh. Navneet Bathri</h4>
                     <p>Treasurer</p>
                 </div>
 
                 <div class="member-card">
                     <div class="member-avatar">E1</div>
-                    <h4>Sh. Vijjwal Kaushik</h4>
+                    <h4>Ms. Shikha </h4>
                     <p>Executive Member</p>
                 </div>
 
                 <div class="member-card">
                     <div class="member-avatar">E2</div>
-                    <h4>Ms. Indu Gupta</h4>
+                    <h4>Sh. Rajiv Gautam</h4>
                     <p>Executive Member</p>
                 </div>
 
                 <div class="member-card">
                     <div class="member-avatar">E3</div>
-                    <h4>Ms. Sneh</h4>
+                    <h4>Sh. Naresh Gupta</h4>
                     <p>Executive Member</p>
                 </div>
 
                 <div class="member-card">
                     <div class="member-avatar">E4</div>
-                    <h4>Sh. S.P. Bansal</h4>
+                    <h4>Sh. Sanju Bisla</h4>
                     <p>Executive Member</p>
                 </div>
 
                 <div class="member-card">
                     <div class="member-avatar">E5</div>
-                    <h4>Sh P.L. Sharma</h4>
+                    <h4>Sh. Rahul Joshi</h4>
                     <p>Executive Member</p>
                 </div>
 
                 <div class="member-card">
                     <div class="member-avatar">E6</div>
-                    <h4>Sh. Vikas Jain</h4>
-                    <p>Executive Member</p>
-                </div>
-
-                <div class="member-card">
-                    <div class="member-avatar">E7</div>
-                    <h4>Sh. Manish Jain</h4>
+                    <h4>Sh. Sushil Kumar</h4>
                     <p>Executive Member</p>
                 </div>
             </div>
