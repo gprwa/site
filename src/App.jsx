@@ -81,20 +81,20 @@ function Navbar() {
 }
 
 // Announcement
-function Announcement() {
-  return (
-    <div className="announcement">
-      <marquee
-        direction="left"
-        scrollamount="15"
-        behavior="scroll"
-      >
-        📢 AGM Meeting Coming Up on 29th November 2026. 
-        Check your email or click on Notices above.
-      </marquee>
-    </div>
-  );
-}
+// function Announcement() {
+//   return (
+//     <div className="announcement">
+//       <marquee
+//         direction="left"
+//         scrollamount="15"
+//         behavior="scroll"
+//       >
+//         📢 AGM Meeting Coming Up on 29th November 2026. 
+//         Check your email or click on Notices above.
+//       </marquee>
+//     </div>
+//   );
+// }
 
 // HERO
 function Hero() {
@@ -685,6 +685,7 @@ function Notices() {
       </div>
 
     </section>
+      
     <section class="events" id="events">
 
         <div class="container">
@@ -707,7 +708,7 @@ function Notices() {
 
             <div class="event-grid">
             
-                <div class="event-card">
+                {/* <div class="event-card">
 
                     <div class="event-top">
                         <div class="event-month">
@@ -732,7 +733,7 @@ function Notices() {
 
                     </div>
 
-                </div>
+                </div> */}
 
                 <div class="event-card">
 
@@ -1095,7 +1096,7 @@ function Layout({ children }) {
     <>
       <Topbar />
       <Navbar />
-      <Announcement />
+      {/* <Announcement /> */}
       {children}
       <Footer />
     </>
