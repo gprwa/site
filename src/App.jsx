@@ -1079,7 +1079,7 @@ function Footer() {
           <span>
             © {new Date().getFullYear()}
             {" "}Green Power Residency RWA.
-            {" "}Site made by <a href = "https://vijjwalkaushik.vercel.app/">@Vijjwal Kaushik</a>@Vijjwal Kaushik
+            {" "}Site made by <a href = "https://vijjwalkaushik.vercel.app/">@Vijjwal Kaushik</a>
           </span>
 
         </div>
